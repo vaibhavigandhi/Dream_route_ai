@@ -28,4 +28,5 @@ Configure the .env file with your Gemini API key.
 
 Run the project:
 
-streamlit run ai_career_predictor.py
+py -m streamlit run app.py                                         
+                          

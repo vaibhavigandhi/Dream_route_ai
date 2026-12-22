@@ -169,7 +169,7 @@ IMPORTANT:
 # APPLICATION UI
 st.title("🎓 Dream Route AI")
 
-st.subheader("AI Career Path Predictor")
+st.subheader("BY SHARDA VIDYA MANDIR")
 
 st.write(
     "Discover possible career opportunities based on "
@@ -393,5 +393,5 @@ if submitted:
 st.divider()
 
 st.caption(
-    "Dream Route AI | Class 12 Artificial Intelligence Project"
+    "Dream Route AI | Class 12 Artificial Intelligence Project by AREEBA, ADIBA, VANSHIKA,VAIBHAVI,BHUMIKA"
 )

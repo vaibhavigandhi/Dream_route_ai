@@ -1,0 +1,236 @@
+# DREAM ROUTE AI
+## AI CAREER PATH PREDICTOR
+
+**ARTIFICIAL INTELLIGENCE PROJECT**
+
+**Academic Session: 2026–2027**
+
+**Submitted By:**  
+**Class:** XII – A  
+**School:** Sharda Vidya Mandir  
+**Subject:** Artificial Intelligence  
+**Submitted To:** __________________
+
+---
+
+# CERTIFICATE
+
+This is to certify that _______ of Class XII-A, Sharda Vidya Mandir, has successfully completed the Artificial Intelligence project titled "Dream Route AI – AI Career Path Predictor" during the academic session 2026–2027 under the guidance of the subject teacher.
+
+Teacher's Signature: __________
+
+Principal's Signature: __________
+
+Date: __________
+
+---
+
+# DECLARATION
+
+I,___________, hereby declare that this project titled "Dream Route AI – AI Career Path Predictor" is my original educational project developed using Python, Streamlit and Google Gemini API under the guidance of my teacher.
+
+Student's Signature: __________
+
+---
+
+# ACKNOWLEDGEMENT
+
+I sincerely thank my teacher, Principal and school for their guidance and support in completing this project. I am also grateful to my parents and friends for their encouragement.
+
+This project helped me understand Python programming, Artificial Intelligence and API integration.
+
+**name -__________**
+
+---
+
+# INDEX
+
+| S.No. | Topic |
+|---|---|
+| 1 | Introduction |
+| 2 | Problem Statement |
+| 3 | Objectives |
+| 4 | Technologies Used |
+| 5 | Working Methodology |
+| 6 | Features |
+| 7 | Career Matching Algorithm |
+| 8 | Advantages and Limitations |
+| 9 | Future Scope |
+| 10 | Conclusion |
+| 11 | Bibliography |
+| 12 | Viva Questions |
+
+---
+
+# 1. INTRODUCTION
+
+Dream Route AI is an AI-based career guidance application that helps students explore suitable career opportunities according to their interests, subjects, strengths, budget and preferred location.
+
+It uses Python, Streamlit and Google Gemini API to generate personalised career reports.
+
+# 2. PROBLEM STATEMENT
+
+Students often face confusion while choosing careers after Class 12 due to limited awareness of courses, colleges, entrance examinations and financial options.
+
+Dream Route AI aims to reduce this confusion by providing personalised career exploration suggestions.
+
+# 3. OBJECTIVES
+
+1. Provide AI-assisted career guidance.
+2. Identify suitable career fields.
+3. Recommend courses and entrance examinations.
+4. Consider student budget and location.
+5. Generate personalised career reports.
+
+# 4. TECHNOLOGIES USED
+
+1. **Python:** Main programming language.
+2. **Streamlit:** Creates the web application interface.
+3. **Google Gemini API:** Generates AI career reports.
+4. **Python Dotenv:** Manages environment variables.
+5. **VS Code:** Used for coding and development.
+
+# 5. WORKING METHODOLOGY
+
+1. Student enters personal information.
+2. Selects subjects, interests and strengths.
+3. Enters budget and preferred location.
+4. Python matches the information with career categories.
+5. Gemini API generates a detailed career report.
+6. The report is displayed and can be downloaded.
+
+# 6. FEATURES
+
+- Student information form.
+- Interest and subject selection.
+- Career matching system.
+- Budget and location preferences.
+- AI-generated career reports.
+- Downloadable reports.
+- Simple user interface.
+
+# 7. CAREER MATCHING ALGORITHM
+
+The application uses a rule-based algorithm to compare student interests and subjects with predefined career categories.
+
+**Scoring:**
+
+- Matching interest: +2 points.
+- Matching subject: +2 points.
+- Selected relevant strengths: +1 point.
+
+The highest-scoring career fields are displayed first.
+
+These scores are suggestions, not guaranteed predictions.
+
+# 8. ADVANTAGES AND LIMITATIONS
+
+**Advantages:**
+1. Easy to use.
+2. Saves time.
+3. Provides personalised suggestions.
+4. Considers financial preferences.
+5. Helps students explore career options.
+
+**Limitations:**
+1. Requires internet for AI reports.
+2. Depends on API availability.
+3. AI information needs verification.
+4. Cannot replace professional career counselling.
+
+# 9. FUTURE SCOPE
+
+1. Integration of Hugging Face API.
+2. More career categories.
+3. Verified college database.
+4. Multilingual support.
+5. PDF report generation.
+6. Scholarship information.
+
+# 10. CONCLUSION
+
+Dream Route AI demonstrates how Artificial Intelligence can help students explore career opportunities.
+
+By combining Python-based matching with Gemini AI, the application generates personalised career guidance reports.
+
+This project improved my knowledge of Python, Streamlit, API integration and Artificial Intelligence.
+
+# 11. BIBLIOGRAPHY
+
+1. Python: https://docs.python.org/3/
+2. Streamlit: https://docs.streamlit.io/
+3. Google Gemini: https://ai.google.dev/gemini-api/docs
+4. VS Code: https://code.visualstudio.com/docs
+
+# 12. VIVA QUESTIONS AND ANSWERS
+
+**Q1. What is Dream Route AI?**
+
+Ans. It is an AI-based career guidance application.
+
+**Q2. Which language is used?**
+
+Ans. Python.
+
+**Q3. What is Streamlit?**
+
+Ans. A Python framework used to create web applications.
+
+**Q4. What is Gemini API?**
+
+Ans. It connects our application with Google's Gemini AI.
+
+**Q5. What is an API?**
+
+Ans. API stands for Application Programming Interface.
+
+**Q6. What is Artificial Intelligence?**
+
+Ans. AI enables machines to perform tasks that normally require human intelligence.
+
+**Q7. What is a career matching algorithm?**
+
+Ans. It compares student preferences with predefined career categories.
+
+**Q8. Why is budget included?**
+
+Ans. To suggest education options according to affordability.
+
+**Q9. What is a .env file?**
+
+Ans. It stores configuration values such as API keys.
+
+**Q10. What is prompt engineering?**
+
+Ans. It means designing instructions to obtain useful AI responses.
+
+**Q11. Why is internet required?**
+
+Ans. To communicate with the Gemini API.
+
+**Q12. Does this project guarantee a career?**
+
+Ans. No, it provides career exploration suggestions.
+
+**Q13. What is the frontend?**
+
+Ans. The user-facing part of an application.
+
+**Q14. What is the backend?**
+
+Ans. The part that processes information and performs application logic.
+
+**Q15. What did you learn from this project?**
+
+Ans. Python programming, Streamlit, API integration and AI application development.
+
+---
+
+# THANK YOU
+
+**DREAM ROUTE AI**
+
+*Your Interests. Your Strengths. Your Future.*
+
+**Presented by: ___________**  
+**Class XII-A | Sharda Vidya Mandir**

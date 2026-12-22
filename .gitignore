@@ -23,9 +23,6 @@ env/
 .DS_Store
 Thumbs.db
 
-# Generated reports
-*.txt
-
 test.py
 
 apikey.py
